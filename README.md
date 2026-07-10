@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Dhevesh 👋
 
-<!--
-**mdeveshkannan-cpu/mdeveshkannan-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. Robotics & Automation @ TU Dortmund. Building robots, simulations, ROS2 systems, and AI-powered automation — with a background in mechanical CAD design.
 
-Here are some ideas to get you started:
+### 🔧 Featured work
+**[dhevesh_repo](https://github.com/mdeveshkannan-cpu/dhevesh_repo)** — robotics projects: 6 DOF robotic arm, ROS2 hand tracking, TurtleBot navigation, battery RUL prediction.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[cad-hobby](https://github.com/mdeveshkannan-cpu/cad-hobby)** — SolidWorks CAD portfolio: V6 engine assembly, custom chopper build, and a predator yacht design.
+
+### 🛠️ Tools
+ROS2 · MoveIt · Gazebo · RViz · Isaac Sim · Python · MATLAB · C++ · SolidWorks · CATIA V5 · Creo · PyTorch · TensorFlow
+
+### 📫 Reach me
+mdeveshkannan@gmail.com · [LinkedIn](https://www.linkedin.com/in/dheveshkannans/)
