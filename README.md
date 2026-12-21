@@ -17,8 +17,8 @@
 I build robots that learn from their own experience. My current project turns a low-cost **SO-101 arm** into an independent robot: a servo-accurate MuJoCo digital twin, a learned delay compensator, hand-tracking teleoperation and a grasping policy that **teaches itself with no human labels**, then runs on the real arm with a wrist camera.
 
 <p align="center">
-  <a href="https://github.com/mdeveshkannan-cpu/SO101/blob/main/docs/img/hand_tracking_demo.mp4"><img src="assets/hand_tracking.gif" width="90%" alt="Hand tracking: webcam hand keypoints driving a simulated SO-101 arm"></a>
-  <br><sub>Live hand tracking: the simulated SO-101 follows my hand through a webcam (1.5x speed, click for the full clip)</sub>
+  <img src="assets/hand_tracking.gif" width="90%" alt="Hand tracking: webcam hand keypoints driving a simulated SO-101 arm">
+  <br><sub>Live hand tracking: the simulated SO-101 follows my hand through a webcam (1.5x speed)</sub>
 </p>
 
 ---
