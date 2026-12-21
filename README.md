@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Robots: Go2, Franka Panda, Unitree G1 humanoid, SO-101, Brazzo arm, Spot">
+  <img src="assets/banner_robots.jpg" width="100%" alt="Robots: Go2, Franka Panda, Unitree G1 humanoid, SO-101, Brazzo arm, Spot">
   <br><sub>SO-101 and my own Brazzo arm, with Unitree G1 and Go2, Franka Panda and Spot rendered from MuJoCo Menagerie</sub>
 </p>
 
