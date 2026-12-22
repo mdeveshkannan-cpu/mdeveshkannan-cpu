@@ -14,13 +14,29 @@
   <a href="https://github.com/mdeveshkannan-cpu/SO101"><img src="https://img.shields.io/badge/Flagship-SO--101%20robot%20that%20learns-1f4fd8?logo=github" alt="SO101 repo"></a>
 </p>
 
-## Latest: the real SO-101 clears a table by itself
+## 🆕 Latest: the real SO-101 clears a table by itself
 
 <p align="center">
-  <img src="assets/clear_table.gif" width="100%" alt="Real SO-101 wrist camera: two failed pen grasps, then a working one">
+  <img src="assets/clear_table.gif" width="100%" alt="Two failed pen grasps and the one that worked, seen from the real gripper camera">
 </p>
 
-Wrist camera only, no markers or fixed camera. Two failed pen grasps, diagnosed from the run's own video and servo logs, then fixed by calibrating the camera pose and gripper zero: 2 of 2 pens cleared.
+Wrist camera only, no markers and no fixed camera. The first pen grasps failed. I diagnosed them from the run's own video and servo logs, then fixed them by calibrating the camera pose and the gripper zero. After the fix, it cleared 2 of 2 pens.
+
+<p align="center">
+  <img src="assets/clear_mirror.gif" width="100%" alt="Real gripper camera next to the live MuJoCo mirror during a table-clearing run">
+  <br><sub>A whole real run at 12x speed: the real gripper camera (left) and the live MuJoCo mirror of the servo positions (right), which checks every goal before it is sent.</sub>
+</p>
+
+**Training in simulation.** In MuJoCo, 100 simulated arms practise clearing randomised desks for 40 rounds. The best network fully cleared 92 of 100 new desks and 98% of the items. For now this is sim only: the real runs above use the detector and planned grips.
+
+<table>
+<tr>
+<td width="62%"><img src="assets/clear_train_100.jpg" width="100%" alt="100 simulated arms clearing desks, round 40"></td>
+<td width="38%"><img src="assets/clear_sim_test.gif" width="100%" alt="Trained network on new test desks"><br><img src="assets/clear_train_curve.png" width="100%" alt="Training curve"></td>
+</tr>
+</table>
+
+---
 
 I build robots that learn from their own experience. My current project turns a low-cost **SO-101 arm** into an independent robot: a servo-accurate MuJoCo digital twin, a learned delay compensator, hand-tracking teleoperation and a grasping policy that **teaches itself with no human labels**, then runs on the real arm with a wrist camera.
 
