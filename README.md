@@ -14,6 +14,14 @@
   <a href="https://github.com/mdeveshkannan-cpu/SO101"><img src="https://img.shields.io/badge/Flagship-SO--101%20robot%20that%20learns-1f4fd8?logo=github" alt="SO101 repo"></a>
 </p>
 
+## Latest: the real SO-101 clears a table by itself
+
+<p align="center">
+  <img src="assets/clear_table.gif" width="100%" alt="Real SO-101 wrist camera: two failed pen grasps, then a working one">
+</p>
+
+Wrist camera only, no markers or fixed camera. Two failed pen grasps, diagnosed from the run's own video and servo logs, then fixed by calibrating the camera pose and gripper zero: 2 of 2 pens cleared.
+
 I build robots that learn from their own experience. My current project turns a low-cost **SO-101 arm** into an independent robot: a servo-accurate MuJoCo digital twin, a learned delay compensator, hand-tracking teleoperation and a grasping policy that **teaches itself with no human labels**, then runs on the real arm with a wrist camera.
 
 <p align="center">
