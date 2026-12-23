@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="52" viewBox="0 0 900 52">
+<style>
+.r{font:600 22px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#5b8cff;opacity:0}
+.r0{animation:k0 16s infinite} @keyframes k0{0%,0.00%{opacity:0;transform:translateY(8px)} 2.00%,22.00%{opacity:1;transform:translateY(0)} 25.00%,100%{opacity:0;transform:translateY(-8px)}}
+.r1{animation:k1 16s infinite} @keyframes k1{0%,24.99%{opacity:0;transform:translateY(8px)} 27.00%,47.00%{opacity:1;transform:translateY(0)} 50.00%,100%{opacity:0;transform:translateY(-8px)}}
+.r2{animation:k2 16s infinite} @keyframes k2{0%,49.99%{opacity:0;transform:translateY(8px)} 52.00%,72.00%{opacity:1;transform:translateY(0)} 75.00%,100%{opacity:0;transform:translateY(-8px)}}
+.r3{animation:k3 16s infinite} @keyframes k3{0%,74.99%{opacity:0;transform:translateY(8px)} 77.00%,97.00%{opacity:1;transform:translateY(0)} 100.00%,100%{opacity:0;transform:translateY(-8px)}}
+</style>
+<text class="r r0" x="50%" y="34" text-anchor="middle">Teaching a low-cost robot arm to grasp by itself</text>
+<text class="r r1" x="50%" y="34" text-anchor="middle">Real-to-sim digital twins in MuJoCo</text>
+<text class="r r2" x="50%" y="34" text-anchor="middle">Hand-tracking teleop with learned lag compensation</text>
+<text class="r r3" x="50%" y="34" text-anchor="middle">Vision-based pick and place on real hardware</text>
+</svg>
