@@ -57,7 +57,10 @@
 ## ✋ Hand-tracking teleop
 
 <p align="center"><img src="assets/hand_teleop_real_v2.gif" width="80%" alt="Real SO-101 picking up a rubber duck while following my hand through a webcam"></p>
-<p align="center"><sub>The real arm following my hand: it picks up the duck and puts it down (3x speed). Below: the webcam hand tracking driving the simulator.</sub></p>
+<p align="center"><sub>The real arm following my hand: it picks up the duck and puts it down (3x speed).</sub></p>
+
+<p align="center"><img src="assets/webcam_hand_tracking.gif" width="55%" alt="Webcam view with MediaPipe hand keypoints tracking my open and closed hand"></p>
+<p align="center"><sub>Webcam hand tracking (MediaPipe keypoints) from a teleop session.</sub></p>
 
 <p align="center"><img src="assets/hand_tracking.gif" width="90%" alt="Hand tracking: webcam hand keypoints driving a simulated SO-101 arm"></p>
 
