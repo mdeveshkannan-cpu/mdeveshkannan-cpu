@@ -49,14 +49,14 @@
 
 ## 🦆 Real arm in action: vision pick and place
 
-<p align="center"><img src="assets/duck_vision_synced.gif" width="100%" alt="Phone video of the real SO-101 grasping a rubber duck, synced with its wrist camera and live MuJoCo mirror"></p>
+<p align="center"><img src="assets/duck_vision_synced_v2.gif" width="100%" alt="Phone video of the real SO-101 grasping a rubber duck, synced with its wrist camera and live MuJoCo mirror"></p>
 <p align="center"><sub>Phone video synced with the robot's own recording: it finds the duck with the wrist camera, grasps it, lifts it and checks every move in the MuJoCo mirror (5x speed).</sub></p>
 
 <br>
 
 ## ✋ Hand-tracking teleop
 
-<p align="center"><img src="assets/hand_teleop_real.gif" width="80%" alt="Real SO-101 picking up a rubber duck while following my hand through a webcam"></p>
+<p align="center"><img src="assets/hand_teleop_real_v2.gif" width="80%" alt="Real SO-101 picking up a rubber duck while following my hand through a webcam"></p>
 <p align="center"><sub>The real arm following my hand: it picks up the duck and puts it down (3x speed). Below: the webcam hand tracking driving the simulator.</sub></p>
 
 <p align="center"><img src="assets/hand_tracking.gif" width="90%" alt="Hand tracking: webcam hand keypoints driving a simulated SO-101 arm"></p>
