@@ -78,6 +78,24 @@
 
 <br>
 
+## 🤖 myCobot 280: vision-guided sorting and stacking (lab project, with a teammate)
+
+<table>
+<tr>
+<td width="38%" valign="top"><img src="assets/mycobot_stack.gif" width="100%" alt="myCobot 280 stacking a red, yellow and blue cube with a suction gripper"><br><sub>Stacking: red, then yellow, then blue (3x speed).</sub></td>
+<td width="62%" valign="top"><img src="assets/mycobot_sort.gif" width="100%" alt="myCobot 280 picking cubes off a plate and dropping each into the bin for its colour"><br><sub>Sorting: each object picked off the plate and dropped into the bin for its colour (5x speed).</sub></td>
+</tr>
+</table>
+
+<p align="center"><img src="assets/mycobot_detection.jpg" width="100%" alt="Overhead camera views: two ArUco markers mapped to the robot base frame, cubes and a cylinder classified by circularity and fill, and the live vision window with an id and position per object"></p>
+<p align="center"><sub>Overhead camera: ArUco calibration to the robot base frame · shape classification (circularity and fill) · live detections with an id and position for each object.</sub></p>
+
+A real myCobot 280 Pi finds objects by colour and shape (HSV + contour shape detection, OpenCV), calibrates from two ArUco markers at every start, and sorts and stacks them with a suction gripper through ROS 2 Jazzy and MoveIt 2. 3 of 3 sorted and stacked, 32 of 34 shapes classified right with 0 wrong, 7.4 mm max contact error.
+
+<img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white"> <img src="https://img.shields.io/badge/MoveIt%202-1f2937?style=flat-square"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"> <img src="https://img.shields.io/badge/myCobot%20280-0f766e?style=flat-square">
+
+<br>
+
 ## 🦾 SO-101 project gallery
 
 <table>
@@ -125,24 +143,6 @@ An STS3215 servo model identified from the real arm. The arm holds its pose, giv
 </td>
 </tr>
 </table>
-
-<br>
-
-## 🤖 myCobot 280: vision-guided sorting and stacking (lab project, with a teammate)
-
-<table>
-<tr>
-<td width="38%" valign="top"><img src="assets/mycobot_stack.gif" width="100%" alt="myCobot 280 stacking a red, yellow and blue cube with a suction gripper"><br><sub>Stacking: red, then yellow, then blue (3x speed).</sub></td>
-<td width="62%" valign="top"><img src="assets/mycobot_sort.gif" width="100%" alt="myCobot 280 picking cubes off a plate and dropping each into the bin for its colour"><br><sub>Sorting: each object picked off the plate and dropped into the bin for its colour (5x speed).</sub></td>
-</tr>
-</table>
-
-<p align="center"><img src="assets/mycobot_detection.jpg" width="100%" alt="Overhead camera views: two ArUco markers mapped to the robot base frame, cubes and a cylinder classified by circularity and fill, and the live vision window with an id and position per object"></p>
-<p align="center"><sub>Overhead camera: ArUco calibration to the robot base frame · shape classification (circularity and fill) · live detections with an id and position for each object.</sub></p>
-
-A real myCobot 280 Pi finds objects by colour and shape (HSV + contour shape detection, OpenCV), calibrates from two ArUco markers at every start, and sorts and stacks them with a suction gripper through ROS 2 Jazzy and MoveIt 2. 3 of 3 sorted and stacked, 32 of 34 shapes classified right with 0 wrong, 7.4 mm max contact error.
-
-<img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white"> <img src="https://img.shields.io/badge/MoveIt%202-1f2937?style=flat-square"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"> <img src="https://img.shields.io/badge/myCobot%20280-0f766e?style=flat-square">
 
 <br>
 
