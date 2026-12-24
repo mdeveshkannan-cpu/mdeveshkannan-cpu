@@ -27,6 +27,13 @@
 
 <table>
 <tr>
+<td width="50%" valign="top"><img src="assets/desk_clear_fail.gif" width="100%" alt="Phone view: the real arm lifts a pen, then the pen slips out and drops back on the desk"><br><sub>Phone view of a failed try: the gripper lifts the pen, then it slips out and falls back onto the desk.</sub></td>
+<td width="50%" valign="top"><img src="assets/desk_clear_car.gif" width="100%" alt="Phone view: the real arm grasps a toy car and carries it off the desk"><br><sub>Phone view of a successful pick: it grasps the toy car, lifts it and carries it off the desk.</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td colspan="2">
 <img src="assets/clear_mirror.gif" width="100%" alt="Real gripper camera next to the live MuJoCo mirror during a table-clearing run"><br>
 <sub>🔁 <b>Real ↔ sim, live.</b> A whole real run at 12x speed. On the left is the real gripper camera. On the right, a MuJoCo mirror of the servo positions checks every goal before it is sent.</sub>
