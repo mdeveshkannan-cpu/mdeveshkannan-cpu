@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/9612058a-6607-4a73-83f1-25390533c65b
+
 <img src="assets/header.png" width="100%" alt="Dhevesh Kannan Margabandu, robotics engineer, with SO-101, Brazzo arm, Unitree G1 and Go2, Franka Panda and Spot">
 
 <p align="center"><img src="assets/roles.svg" width="80%" alt="Robot learning, digital twins, teleoperation and vision-based manipulation"></p>
