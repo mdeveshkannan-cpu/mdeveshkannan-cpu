@@ -81,8 +81,8 @@ A real myCobot 280 Pi finds objects by colour and shape (HSV + contour shape det
 
 ## ✋ Hand-tracking teleop
 
-<p align="center"><a href="https://github.com/mdeveshkannan-cpu/mdeveshkannan-cpu/blob/main/assets/ghost_ahead_demo.mp4"><img src="assets/ghost_ahead.gif" width="80%" alt="Ghost Ahead: the real SO-101 steered by webcam hand tracking, with a look-ahead ghost overlay"></a></p>
-<p align="center"><sub>Ghost Ahead: my real SO-101 steered by webcam hand tracking (21 Dec), with a look-ahead ghost showing where the arm will be when a delayed command lands. The network delay and the ghost were added afterwards from the run's motor log; with 0.3 s delay each way the ghost is 0.4 cm off vs 2.7 cm without. Click for the full 1:53 video.</sub></p>
+<p align="center"><a href="https://github.com/mdeveshkannan-cpu/mdeveshkannan-cpu/blob/main/assets/ghost_ahead_short.mp4"><img src="assets/ghost_ahead.gif" width="80%" alt="Ghost Ahead: the real SO-101 steered by webcam hand tracking, with a look-ahead ghost overlay"></a></p>
+<p align="center"><sub>Ghost Ahead: my real SO-101 steered by webcam hand tracking (21 Dec), with a look-ahead ghost showing where the arm will be when a delayed command lands. The network delay and the ghost were added afterwards from the run's motor log; with 0.3 s delay each way the ghost is 0.4 cm off vs 2.7 cm without. Click for the 39 s video.</sub></p>
 
 <p align="center"><img src="assets/webcam_hand_tracking.gif" width="55%" alt="Webcam view with MediaPipe hand keypoints tracking my open and closed hand"></p>
 <p align="center"><sub>Webcam hand tracking (MediaPipe keypoints), recorded in a separate session from the real-arm clip above.</sub></p>
